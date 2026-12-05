@@ -4,7 +4,7 @@
 
 [![Скачать для Windows 11 x64](https://img.shields.io/badge/Скачать-Windows%2011%20x64-2563EB?style=for-the-badge)](https://github.com/NeyT31/FluxBar-Releases/releases/download/v0.0.7-rc3/FluxBar-0.0.7-rc3-win-x64.zip)
 
-[Страница релиза RC3](https://github.com/NeyT31/FluxBar-Releases/releases/tag/v0.0.7-rc3) · [Все версии](https://github.com/NeyT31/FluxBar-Releases/releases)
+[Страница релиза RC3](https://github.com/NeyT31/FluxBar-Releases/releases/tag/v0.0.7-rc3) · [Исходники RC3 (MIT)](https://github.com/NeyT31/FluxBar-Source/tree/effac49c9bdd3765198d81a7f8b275bf589d6361) · [Все версии](https://github.com/NeyT31/FluxBar-Releases/releases)
 
 **0.0.7 RC3** · Windows 11 x64 · ZIP, 33 МБ · портативная версия
 
@@ -32,4 +32,4 @@ RC3 — предрелиз для тестирования, не стабиль�
 
 [SHA256SUMS.txt](https://github.com/NeyT31/FluxBar-Releases/releases/download/v0.0.7-rc3/SHA256SUMS.txt) · [Файлы релиза и исходники Qt](https://github.com/NeyT31/FluxBar-Releases/releases/tag/v0.0.7-rc3#assets)
 
-Это репозиторий для распространения сборок. Исходный код самого FluxBar здесь не публикуется. Уведомления и лицензии зависимостей лежат в `Third-party/NOTICE.txt` внутри ZIP. Для запуска скачивать исходники Qt отдельно не нужно.
+Этот репозиторий содержит готовые сборки. [Исходный код FluxBar RC3](https://github.com/NeyT31/FluxBar-Source/tree/effac49c9bdd3765198d81a7f8b275bf589d6361) опубликован отдельно под MIT. Уведомления и лицензии зависимостей лежат в `Third-party/NOTICE.txt` внутри ZIP. Для запуска скачивать исходники Qt отдельно не нужно.
